@@ -16,7 +16,7 @@ This project improved my understanding of 3D graphics, scene management, lightin
 
 ## 🎮 Play Online
 
-https://darshilking208.github.io/night-city-drive/
+https://DarshilPrajapati208.github.io/night-city-drive/
 
 ## 🎮 Controls
 
